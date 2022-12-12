@@ -32,29 +32,73 @@ Then visit the following address: http://127.0.0.1:8000 and you should see the f
 > An app is a web application that does something – e.g., a blog system, a database of public records or a small poll app.
 
 ```bash
-python manage.py startapp scout
+python manage.py startapp api
 ```
 
-## Setup Mongodb
-> MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need
+### Register the app in the Project
+Add the following in `settings.py`
+
+```py
+INSTALLED_APPS = [
+    'api.apps.ApiConfig'
+]
+```
+
+## Setup Django CORS
+```
+pip install django-cors-headers
+```
+
+Register Cors in `settings.py`
+```py
+INSTALLED_APPS = [
+    'corsheaders',
+]
+```
+
+Add Cors Middleware
+```py
+MIDDLEWARE = [
+    'corsheaders.middleware.CorsMiddleware',
+]
+
+CORS_ORIGIN_ALLOW_ALL = False
+CORS_ORIGIN_WHITELIST = (
+    'http://localhost:5173',
+)
+```
+> Note: CorsMiddleware should be placed as high as possible, especially before any middleware that can generate responses such as CommonMiddleware.
+
+## Setup SQLite
+> SQLite is a database engine. It is software that allows users to interact with a relational database. In SQLite, a database is stored in a single file.
 
 ### Installation
-Install MongoDB from the following link: https://www.mongodb.com/try/download/community
-
-## Django & Mongodb integration
-### Djongo (not a typo) Installation
-> Use Mongodb as a backend database for your django project, without changing a single django model!
-
-```bash
-pip install djongo
-```
-### Change database settings
-Change the settings in `settings.py`
+SQLite is already installed with django.
+Database settings in `settings.py`
 ```py
 DATABASES = {
     'default': {
-        'ENGINE': 'djongo',
-        'NAME': 'mediascout',
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
 ```
+### Create Migration
+To create a migration:
+```bash
+python manage.py migrate
+```
+
+## Django Admin
+> Generating admin sites for your staff or clients to add, change, and delete content is tedious work that doesn’t require much creativity. For that reason, Django entirely automates creation of admin interfaces for models.
+
+### Create super user
+```bash
+python manage.py createsuperuser
+```
+
+### Test super user
+After running the server, visit /admin and login with the superuser credentials.
+
+You should see something like this:
+![django Admin page](/images/djangoAdminPage.png)
