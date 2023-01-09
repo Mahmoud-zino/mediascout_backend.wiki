@@ -7,6 +7,9 @@
 ### Install Django
 ```bash
 python -m pip install Django
+
+#install rest framework
+pip install djangorestframework 
 ```
 
 Verify installation
@@ -62,10 +65,12 @@ MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',
 ]
 
-CORS_ORIGIN_ALLOW_ALL = False
-CORS_ORIGIN_WHITELIST = (
-    'http://localhost:5173',
-)
+CORS_ALLOW_CREDENTIALS = True
+
+CORS_ALLOW_HEADERS = [
+    'x-csrftoken',
+    'content-type',
+]
 ```
 > Note: CorsMiddleware should be placed as high as possible, especially before any middleware that can generate responses such as CommonMiddleware.
 
