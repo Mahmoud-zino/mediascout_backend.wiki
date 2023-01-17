@@ -39,3 +39,7 @@ Example: http://127.0.0.1:8000/api/user/get
 |  ADD   |  /api/user/add   |  POST  |   name   |            created user data             | 200, 400, 401, 405 |   api.add_user    |
 |  EDIT  |  /api/user/edit  |  PUT   | id, name |             edited user data             | 200, 400, 401, 405 |  api.change_user  |
 | DELETE | /api/user/delete | DELETE |    id    | "Message": "200 Deleted User with id: x" | 200, 400, 401, 405 |  api.delete_user  |
+
+### /user/youtube
+> the `youtube` path is responsible to manage the targeted user youtube record.
+

@@ -107,3 +107,39 @@ After running the server, visit /admin and login with the superuser credentials.
 
 You should see something like this:
 ![django Admin page](/images/djangoAdminPage.png)
+
+## Env Variables
+> to load sensitive data from a file django uses python-dotenv package.
+
+### Installation
+```bash
+pip install python-dotenv
+```
+
+### env file
+Create an .env file in the project root and write all env Variables needed.
+```env
+API_KEY=XXXXXXXXXXXXXXXXXXXXXXX
+```
+
+### Usage
+To use the variables then
+```py
+import os
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
+
+# Access environment variables
+API_KEY = os.getenv('API_KEY')
+```
+
+> Note that `.env` file should be ignored in the `.gitignore` file so no keys are leaked to github.
+
+## Youtube API
+to interact with the youtube api use the package `google-api-python-client`.
+
+```bash
+pip install google-api-python-client
+```
