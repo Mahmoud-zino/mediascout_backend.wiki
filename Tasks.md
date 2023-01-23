@@ -1,4 +1,15 @@
 # Periodic Tasks
+## Table of Contents
+- [ Celery](#[-celery)
+- [ Setup](#[-setup)
+- [ load django default settings](#[-load-django-default-settings)
+- [ add rabbitmq as broker](#[-add-rabbitmq-as-broker)
+- [ discover tasks with the tag @shared_task](#[-discover-tasks-with-the-tag-@shared_task)
+- [ configure tasks](#[-configure-tasks)
+- [ Running the tasks](#[-running-the-tasks)
+- [ Available Tasks](#[-available-tasks)
+---
+
 ## Celery
 > Celery is an open-source task queue or job queue written in Python that allows you to run asynchronous tasks in the background. It can be used to offload long-running tasks from a web application so that the web server can continue to handle new requests. Celery uses a message broker (such as RabbitMQ or Redis) to communicate between the web application and the task queue. This allows tasks to be added to the queue and executed by worker processes on separate machines, making it useful for distributed systems.
 
@@ -57,3 +68,11 @@ the tasks are then run from the docker container, with help of the following com
 celery -A mediaScout_django worker --beat --loglevel=info
 ```
 > Note: this command works only in linux environment for windows another command should be used.
+
+## Available Tasks
+
+### update_youtube_videos
+Is executed every 60 seconds and searches all channels exiting in the data base and try to get a list of youtube videos that are not already installed.
+
+### download_new_videos
+Downloads a video when triggered.
