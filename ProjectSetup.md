@@ -1,5 +1,4 @@
 
-# Project Setup
 ## Table of Contents
 - [ Table of Contents](#[-table-of-contents)
 - [ Django setup](#[-django-setup)

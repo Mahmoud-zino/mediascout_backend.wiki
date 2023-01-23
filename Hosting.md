@@ -1,4 +1,3 @@
-# Hosting
 ## Building steps
 1. The frontend generates all frontend related files and the templates.
 2. The frontend replace the files in django template and static files.

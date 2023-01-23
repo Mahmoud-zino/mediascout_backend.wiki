@@ -1,4 +1,3 @@
-# Containerized
 ## Motive
 As the project needs a scheduling mechanism and we are using `Celerey` which needs a `rabbitmq` server to run.
 Using the standard method is time consuming and it is hard to manage all servers separately.

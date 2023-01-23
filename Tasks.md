@@ -1,4 +1,3 @@
-# Periodic Tasks
 ## Table of Contents
 - [ Celery](#[-celery)
 - [ Setup](#[-setup)

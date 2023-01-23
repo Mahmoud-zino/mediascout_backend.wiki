@@ -1,4 +1,3 @@
-# API
 ## Table of Contents
 - [ Description](#[-description)
 - [ API Interface](#[-api-interface)
