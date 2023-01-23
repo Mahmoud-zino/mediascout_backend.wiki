@@ -1,24 +1,3 @@
-
-## Table of Contents
-- [ Table of Contents](#[-table-of-contents)
-- [ Django setup](#[-django-setup)
-- [ Install Django](#[-install-django)
-- [ Initialize django project](#[-initialize-django-project)
-- [ Create App](#[-create-app)
-- [ Register the app in the Project](#[-register-the-app-in-the-project)
-- [ Setup Django CORS](#[-setup-django-cors)
-- [ Setup SQLite](#[-setup-sqlite)
-- [ Installation](#[-installation)
-- [ Create Migration](#[-create-migration)
-- [ Django Admin](#[-django-admin)
-- [ Create super user](#[-create-super-user)
-- [ Test super user](#[-test-super-user)
-- [ Env Variables](#[-env-variables)
-- [ Installation](#[-installation)
-- [ env file](#[-env-file)
-- [ Usage](#[-usage)
-- [ Youtube API](#[-youtube-api)
----
 ## Django setup
 > Django is a high-level Python web framework that encourages rapid development and clean, pragmatic design. Built by experienced developers, it takes care of much of the hassle of web development, so you can focus on writing your app without needing to reinvent the wheel. It’s free and open source.
 
@@ -47,7 +26,7 @@ python manage.py runserver
 ```
 Then visit the following address: http://127.0.0.1:8000 and you should see the following: 
 
-![django Startup](/images/djangoStartup.png)
+![django Startup](https://github.com/Mahmoud-zino/mediascout_backend/blob/main/images/djangoStartup.png)
 
 
 ## Create App
@@ -125,7 +104,7 @@ python manage.py createsuperuser
 After running the server, visit /admin and login with the superuser credentials.
 
 You should see something like this:
-![django Admin page](/images/djangoAdminPage.png)
+![django Admin page](https://github.com/Mahmoud-zino/mediascout_backend/blob/main/images/djangoAdminPage.png)
 
 ## Env Variables
 > to load sensitive data from a file django uses python-dotenv package.
