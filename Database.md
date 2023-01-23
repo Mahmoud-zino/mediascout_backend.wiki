@@ -1,2 +1,2 @@
 ## Diagram
-![Data base diagram](Images/DBDiagram.png)
+![Data base diagram](https://github.com/Mahmoud-zino/mediascout_backend/blob/main/images/DBDiagram.png)
