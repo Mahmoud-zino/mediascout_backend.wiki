@@ -1,12 +1,3 @@
-## Table of Contents
-- [ Description](#[-description)
-- [ API Interface](#[-api-interface)
-- [ /admin](#[-/admin)
-- [ /auth](#[-/auth)
-- [ /user](#[-/user)
-- [ /user/youtube](#[-/user/youtube)
-- [ /user/youtube/video](#[-/user/youtube/video)
----
 ## Description
 
 > An API (Application Programming Interface) is a set of rules and protocols that defines how two software systems can interact with each other. APIs allow different software systems to communicate with each other and exchange data in a structured and predictable way.
