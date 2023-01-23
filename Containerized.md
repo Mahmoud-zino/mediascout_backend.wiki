@@ -27,4 +27,4 @@ Celery is used to run tasks periodically.
 
 ## Diagram
 
-![Docker stack](/images/docker.jpg/)
+![Docker stack](https://github.com/Mahmoud-zino/mediascout_backend/blob/main/images/docker.jpg)
